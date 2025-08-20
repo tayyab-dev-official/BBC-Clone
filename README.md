@@ -2,7 +2,9 @@
 
 A responsive BBC News website clone built with React and Vite, featuring a modern grid layout and mobile-first design.
 
-**Author:** Mohammad Tayyab
+## 🌐 Live Demo
+
+[View the live site here](https://keshf-news.netlify.app/)
 
 ## ✨ Features
 
@@ -58,4 +60,7 @@ npm run preview
 - GitHub: [@tayyab-dev-official](https://github.com/tayyab-dev-official)
 - LinkedIn: [Mohammad Tayyab](https://www.linkedin.com/in/mohammad-tayyab-91ba5236b/)
 - Email: tayyab.professional.official@gmail.com
+
+```
+
 ```
