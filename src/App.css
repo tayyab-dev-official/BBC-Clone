@@ -6,7 +6,6 @@
 }
 
 .featured-article {
-    grid-row: 1 / 2;
     display: flex;
     gap: 20px;
 }
@@ -32,12 +31,15 @@
 }
 
 @media (min-width: 769px){
+
   .featured-article {
     grid-column: span 9;
   }
-  .featured-article > img {
-    height: auto;
+
+  .featured-article-text{
+    width: 40%;
   }
+
   .regular-article {
     grid-column: span 3;
   }

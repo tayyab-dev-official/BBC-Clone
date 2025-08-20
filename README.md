@@ -2,6 +2,8 @@
 
 A responsive BBC News website clone built with React and Vite, featuring a modern grid layout and mobile-first design.
 
+**Author:** Mohammad Tayyab
+
 ## ✨ Features
 
 - **Responsive Design**: Mobile-first approach with breakpoints for tablet and desktop
@@ -49,4 +51,11 @@ npm run preview
 │   ├── index.css          # Global styles
 │   └── main.jsx           # Application entry point
 └── package.json
+```
+
+## 📞 Contact
+
+- GitHub: [@tayyab-dev-official](https://github.com/tayyab-dev-official)
+- LinkedIn: [Mohammad Tayyab](https://www.linkedin.com/in/mohammad-tayyab-91ba5236b/)
+- Email: tayyab.professional.official@gmail.com
 ```
